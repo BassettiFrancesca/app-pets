@@ -1,7 +1,7 @@
 import { Routes } from '@angular/router';
-import { Registry } from '../registry/registry';
+import { RegistryComponent } from '../registry/registry.component';
 
 export const routes: Routes = [
     { path: '', redirectTo: '/home', pathMatch: 'full' }, 
-    { path: 'home', component: Registry }
+    { path: 'home', component: RegistryComponent }
 ];
